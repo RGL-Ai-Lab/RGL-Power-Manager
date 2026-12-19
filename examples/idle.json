@@ -1,0 +1,16 @@
+{
+  "observation": {
+    "manual_hold": false,
+    "interactive_session": false,
+    "jobs_running": false,
+    "backup_running": false,
+    "inhibitor_active": false,
+    "lid_open_unlocked": false,
+    "at": 2000,
+    "idle": true,
+    "continuous": true,
+    "wake_qualified": false
+  },
+  "now": 2000,
+  "idle_since": 100
+}
